@@ -1,0 +1,7 @@
+{
+  "name": "M-Uber (Mongolian Uber Clone)",
+  "description": "A Mongolian version of a ride-sharing application with map integration, fare estimation, and a Gemini-powered travel assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
